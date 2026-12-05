@@ -510,23 +510,12 @@ picture.hero > img {
 
 body > footer {
   margin-top: 3em;
-  padding-top: 1em;
-    background-color: #cedad3;
-    border-top: solid 1px #aabdb2;
+  background-color: #cedad3;
+  border-top: solid 1px #aabdb2;
 }
 
-.footline {
-    display: flex;
-    align-items: baseline;
-    gap: 1em;
-}
-
-.inline-links {
-    display: flex;
-    gap: 1em;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.horizontal-links {
+  margin-bottom: 1.5rem;
 }
 
 body > footer .smallprint p {
@@ -540,9 +529,28 @@ body > footer .reading-area {
     margin: 1em auto 1em 0;
 }
 
+/* Copyright notice */
+
+.footer-controls {
+    display: flex;
+    flex-flow: row-reverse wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 2rem 0 1.5rem;
+}
+
+.copyright,
+.cc-license,
+#theme-toggle {
+    display: flex;
+}
+
+.copyright p {
+  margin: 0;
+}
+
 .cc-license {
   opacity: .7;
-  text-align: right;
 }
 
 .cc-license a {
@@ -601,7 +609,7 @@ nav .is-clickable:hover a {
 /* Theme toggle */
 
 #theme-toggle {
-    margin: .5em 0 1em 0;
+    margin-inline-end: auto;
 }
 
 #theme-toggle-btn {
