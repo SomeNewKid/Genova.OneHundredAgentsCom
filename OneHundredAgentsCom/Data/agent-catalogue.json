@@ -468,7 +468,7 @@
         },
         {
             "title": "Observed Agents",
-            "description": "Adding tracing and observability to agent.",
+            "description": "Adding tracing and observability to agents.",
             "agents": [
                 {
                     "name": "Adventurer Oliver",
